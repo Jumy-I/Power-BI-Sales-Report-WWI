@@ -1,6 +1,6 @@
 
 # Power BI Sales Report – Wide World Importers
-
+<img width="1920" height="1033" alt="Image" src="https://github.com/user-attachments/assets/a6982c22-6788-4393-a94f-da1469a93ee2" />
 
 # Overview
 
